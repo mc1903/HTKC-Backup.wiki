@@ -3,7 +3,7 @@
 ## Configuration Steps
 
 1. Create KeyControl 'Backup User' Account
-1. Edit Script Variables
+1. Edit PowerShell Script Variables
 1. Import KeyControl SSL Certificates
 1. Create Task Scheduler Job
 
