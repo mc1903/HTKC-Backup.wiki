@@ -4,6 +4,6 @@
 
 ![](https://github.com/mc1903/HTKC-Backup/blob/master/Images/Import-SSL-Certificate/1-Browse-to-IP-Address.JPG)
 
-1. Select 'Certificate Error' and then select View Certificates
+2. Select 'Certificate Error' and then select View Certificates
 
 ![](https://github.com/mc1903/HTKC-Backup/blob/master/Images/Import-SSL-Certificate/2-HTTPS-Cert-Error.JPG)
