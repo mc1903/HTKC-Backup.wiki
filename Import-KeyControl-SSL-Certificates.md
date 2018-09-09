@@ -44,3 +44,34 @@
 
 ![](https://github.com/mc1903/HTKC-Backup/blob/master/Images/Import-SSL-Certificate/4-Cert-Path-RootCA-2.JPG)
 
+12. Select Install Certificate.
+
+![](https://github.com/mc1903/HTKC-Backup/blob/master/Images/Import-SSL-Certificate/11-Cert-General-1.JPG)
+
+13. Select Local Machine and then select Next.
+
+![](https://github.com/mc1903/HTKC-Backup/blob/master/Images/Import-SSL-Certificate/5-Import-Cert-1.JPG)
+
+14. Select 'Place all certificates in the following store' and then select Browse.
+
+![](https://github.com/mc1903/HTKC-Backup/blob/master/Images/Import-SSL-Certificate/6-Import-Cert-2.JPG)
+
+15. Select 'Trusted Root Certification Authorities' and the select OK.
+
+![](https://github.com/mc1903/HTKC-Backup/blob/master/Images/Import-SSL-Certificate/7-Import-Cert-3.JPG)
+
+16. Select Next.
+
+![](https://github.com/mc1903/HTKC-Backup/blob/master/Images/Import-SSL-Certificate/8-Import-Cert-4.JPG)
+
+17. Select Finish.
+
+![](https://github.com/mc1903/HTKC-Backup/blob/master/Images/Import-SSL-Certificate/9-Import-Cert-5.JPG)
+
+18. Select OK.
+
+![](https://github.com/mc1903/HTKC-Backup/blob/master/Images/Import-SSL-Certificate/10-Import-Cert-6.JPG)
+
+19. Select OK.
+
+![](https://github.com/mc1903/HTKC-Backup/blob/master/Images/Import-SSL-Certificate/11-Cert-General-1.JPG)
