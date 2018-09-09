@@ -8,6 +8,7 @@
 
 ![](https://github.com/mc1903/HTKC-Backup/blob/master/Images/Import-SSL-Certificate/2-HTTPS-Cert-Error.JPG)
 
-3. Select the 'Certificate Path' tab
+3. Select the 'Certificate Path' tab, then select the 'HyTrust Certificate Authority" and then select 'View Certificate"
 
 ![](https://github.com/mc1903/HTKC-Backup/blob/master/Images/Import-SSL-Certificate/3-Cert-Path-RootCA-1.JPG)
+
