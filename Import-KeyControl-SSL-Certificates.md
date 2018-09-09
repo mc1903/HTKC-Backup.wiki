@@ -76,7 +76,7 @@
 
 ![](https://github.com/mc1903/HTKC-Backup/blob/master/Images/Import-SSL-Certificate/11-Cert-General-1.JPG)
 
-20. Open MMC.EXE, add the 'Certificates (Local Computer) snap-in and confirm the certificates are present in the 'Trusted Root Certification Authorities' folder.
+20. Open MMC.EXE, add the 'Certificates' (Computer Account / Local Computer) snap-in and then confirm the certificates are present in the 'Trusted Root Certification Authorities' folder. May have to refresh to see them.
 
 ![](https://github.com/mc1903/HTKC-Backup/blob/master/Images/Import-SSL-Certificate/12-Cert-Console-Highlighted.JPG)
 
