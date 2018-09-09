@@ -24,3 +24,23 @@
 
 ![](https://github.com/mc1903/HTKC-Backup/blob/master/Images/Import-SSL-Certificate/6-Import-Cert-2.JPG)
 
+7. Select 'Trusted Root Certification Authorities' and the select OK.
+
+![](https://github.com/mc1903/HTKC-Backup/blob/master/Images/Import-SSL-Certificate/7-Import-Cert-3.JPG)
+
+8. Select Next.
+
+![](https://github.com/mc1903/HTKC-Backup/blob/master/Images/Import-SSL-Certificate/8-Import-Cert-4.JPG)
+
+9. Select Finish.
+
+![](https://github.com/mc1903/HTKC-Backup/blob/master/Images/Import-SSL-Certificate/9-Import-Cert-5.JPG)
+
+10. Select OK.
+
+![](https://github.com/mc1903/HTKC-Backup/blob/master/Images/Import-SSL-Certificate/10-Import-Cert-6.JPG)
+
+11. Select OK. 
+
+![](https://github.com/mc1903/HTKC-Backup/blob/master/Images/Import-SSL-Certificate/4-Cert-Path-RootCA-2.JPG)
+
