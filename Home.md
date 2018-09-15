@@ -1,4 +1,5 @@
 # Welcome to the HTKC-Backup wiki!
+![](https://github.com/mc1903/HTKC-Backup/blob/master/docs/images/HyTrust-KeyControl-Logo.png)
 
 ## Configuration Steps
 
